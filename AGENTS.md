@@ -177,3 +177,7 @@ Skip a spec for a docs-only or one-line change.
   redirect from the client store, so authorization must live in the API.
 - Dependencies are exact-pinned for supply-chain safety; changing a version
   requires the matching [DEPENDENCIES.md](DEPENDENCIES.md) row.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
